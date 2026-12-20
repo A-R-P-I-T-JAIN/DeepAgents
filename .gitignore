@@ -1,0 +1,18 @@
+﻿# Local environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments, caches, and generated files
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+outputs/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
